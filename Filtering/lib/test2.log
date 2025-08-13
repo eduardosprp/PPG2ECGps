@@ -1,0 +1,66 @@
+[2025-08-12 11:34:46] [DEBUG] debug message
+[2025-08-12 11:34:46] [INFO] info message
+[2025-08-12 11:34:46] [WARNING] warning message
+[2025-08-12 11:34:46] [ERROR] error message
+[2025-08-12 11:34:46] [CRITICAL] critical message
+[2025-08-12 11:34:46] [ERROR] exception message
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/lib/log_config.py", line 99, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
+[2025-08-12T11:38:25+0300] [DEBUG] debug message
+[2025-08-12T11:38:25+0300] [INFO] info message
+[2025-08-12T11:38:25+0300] [WARNING] warning message
+[2025-08-12T11:38:25+0300] [ERROR] error message
+[2025-08-12T11:38:25+0300] [CRITICAL] critical message
+[2025-08-12T11:38:25+0300] [ERROR] exception message
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/lib/log_config.py", line 99, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
+[2025-08-12T12:53:33+0300] [DEBUG] debug message
+[2025-08-12T12:53:33+0300] [INFO] info message
+[2025-08-12T12:53:33+0300] [WARNING] warning message
+[2025-08-12T12:53:33+0300] [ERROR] error message
+[2025-08-12T12:53:33+0300] [CRITICAL] critical message
+[2025-08-12T12:53:33+0300] [ERROR] exception message
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/lib/log_config.py", line 99, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
+[2025-08-12T12:53:42+0300] [DEBUG] debug message
+[2025-08-12T12:53:42+0300] [INFO] info message
+[2025-08-12T12:53:42+0300] [WARNING] warning message
+[2025-08-12T12:53:42+0300] [ERROR] error message
+[2025-08-12T12:53:42+0300] [CRITICAL] critical message
+[2025-08-12T12:53:42+0300] [ERROR] exception message
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/lib/log_config.py", line 99, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
+[2025-08-12T12:59:39+0300] [DEBUG] debug message
+[2025-08-12T12:59:39+0300] [INFO] info message
+[2025-08-12T12:59:39+0300] [WARNING] warning message
+[2025-08-12T12:59:39+0300] [ERROR] error message
+[2025-08-12T12:59:39+0300] [CRITICAL] critical message
+[2025-08-12T12:59:39+0300] [ERROR] exception message
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/lib/log_config.py", line 95, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
+[2025-08-12T15:44:39+0300] [DEBUG] debug message
+[2025-08-12T15:44:39+0300] [INFO] info message
+[2025-08-12T15:44:39+0300] [WARNING] warning message
+[2025-08-12T15:44:39+0300] [ERROR] error message
+[2025-08-12T15:44:39+0300] [CRITICAL] critical message
+[2025-08-12T15:44:39+0300] [ERROR] exception message
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/lib/log_config.py", line 96, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero

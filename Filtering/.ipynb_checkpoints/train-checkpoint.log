@@ -1,0 +1,75 @@
+nohup: ignoring input
+Using device: cuda:2
+
+Processing record: 86643930_0081
+24685 out of 29634 PPG are valid
+29484 out of 29634 II are valid
+24655 out of 29634 total are valid
+Using cuda:2
+Epoch  1/500 | Train: 0.3930 | Test: 0.4167 | LR: 0.001000 | Time: 5.0s
+Epoch 11/500 | Train: 0.2358 | Test: 0.3309 | LR: 0.001000 | Time: 4.8s
+Epoch 21/500 | Train: 0.1029 | Test: 0.3224 | LR: 0.001000 | Time: 4.7s
+Epoch 31/500 | Train: 0.0702 | Test: 0.3091 | LR: 0.001000 | Time: 4.7s
+Epoch 41/500 | Train: 0.0453 | Test: 0.3140 | LR: 0.001000 | Time: 4.8s
+Epoch 51/500 | Train: 0.0362 | Test: 0.3046 | LR: 0.001000 | Time: 4.8s
+Epoch 61/500 | Train: 0.0211 | Test: 0.3112 | LR: 0.000100 | Time: 4.7s
+Epoch 71/500 | Train: 0.0194 | Test: 0.3132 | LR: 0.000100 | Time: 4.7s
+Epoch 81/500 | Train: 0.0185 | Test: 0.3067 | LR: 0.000100 | Time: 4.7s
+Epoch 91/500 | Train: 0.0172 | Test: 0.3091 | LR: 0.000100 | Time: 4.7s
+Epoch 101/500 | Train: 0.0165 | Test: 0.3115 | LR: 0.000100 | Time: 4.8s
+Epoch 111/500 | Train: 0.0152 | Test: 0.3116 | LR: 0.000010 | Time: 4.7s
+Epoch 121/500 | Train: 0.0151 | Test: 0.3130 | LR: 0.000010 | Time: 4.7s
+Epoch 131/500 | Train: 0.0150 | Test: 0.3122 | LR: 0.000010 | Time: 4.9s
+Epoch 141/500 | Train: 0.0149 | Test: 0.3123 | LR: 0.000010 | Time: 4.6s
+Epoch 151/500 | Train: 0.0148 | Test: 0.3138 | LR: 0.000010 | Time: 4.7s
+Epoch 161/500 | Train: 0.0147 | Test: 0.3139 | LR: 0.000001 | Time: 4.8s
+Epoch 171/500 | Train: 0.0149 | Test: 0.3115 | LR: 0.000001 | Time: 4.8s
+Epoch 181/500 | Train: 0.0147 | Test: 0.3121 | LR: 0.000001 | Time: 4.7s
+Epoch 191/500 | Train: 0.0147 | Test: 0.3111 | LR: 0.000001 | Time: 4.7s
+Epoch 201/500 | Train: 0.0146 | Test: 0.3134 | LR: 0.000001 | Time: 4.8s
+Epoch 211/500 | Train: 0.0147 | Test: 0.3109 | LR: 0.000000 | Time: 4.7s
+Epoch 221/500 | Train: 0.0146 | Test: 0.3111 | LR: 0.000000 | Time: 4.8s
+Epoch 231/500 | Train: 0.0146 | Test: 0.3111 | LR: 0.000000 | Time: 4.7s
+Epoch 241/500 | Train: 0.0146 | Test: 0.3123 | LR: 0.000000 | Time: 4.7s
+Epoch 251/500 | Train: 0.0146 | Test: 0.3122 | LR: 0.000000 | Time: 4.8s
+Epoch 261/500 | Train: 0.0146 | Test: 0.3130 | LR: 0.000000 | Time: 4.8s
+Epoch 271/500 | Train: 0.0146 | Test: 0.3120 | LR: 0.000000 | Time: 4.7s
+Epoch 281/500 | Train: 0.0145 | Test: 0.3119 | LR: 0.000000 | Time: 4.7s
+Epoch 291/500 | Train: 0.0146 | Test: 0.3121 | LR: 0.000000 | Time: 4.7s
+Epoch 301/500 | Train: 0.0147 | Test: 0.3112 | LR: 0.000000 | Time: 4.7s
+Epoch 311/500 | Train: 0.0146 | Test: 0.3131 | LR: 0.000000 | Time: 4.8s
+Epoch 321/500 | Train: 0.0146 | Test: 0.3119 | LR: 0.000000 | Time: 4.7s
+Epoch 331/500 | Train: 0.0146 | Test: 0.3133 | LR: 0.000000 | Time: 4.7s
+Epoch 341/500 | Train: 0.0146 | Test: 0.3121 | LR: 0.000000 | Time: 4.8s
+Epoch 351/500 | Train: 0.0147 | Test: 0.3130 | LR: 0.000000 | Time: 4.7s
+Epoch 361/500 | Train: 0.0145 | Test: 0.3125 | LR: 0.000000 | Time: 4.7s
+Epoch 371/500 | Train: 0.0146 | Test: 0.3120 | LR: 0.000000 | Time: 4.8s
+Epoch 381/500 | Train: 0.0146 | Test: 0.3119 | LR: 0.000000 | Time: 4.8s
+Epoch 391/500 | Train: 0.0146 | Test: 0.3139 | LR: 0.000000 | Time: 4.7s
+Epoch 401/500 | Train: 0.0145 | Test: 0.3111 | LR: 0.000000 | Time: 4.7s
+Epoch 411/500 | Train: 0.0147 | Test: 0.3141 | LR: 0.000000 | Time: 4.7s
+Epoch 421/500 | Train: 0.0147 | Test: 0.3143 | LR: 0.000000 | Time: 4.7s
+Epoch 431/500 | Train: 0.0146 | Test: 0.3128 | LR: 0.000000 | Time: 4.8s
+Epoch 441/500 | Train: 0.0146 | Test: 0.3118 | LR: 0.000000 | Time: 4.6s
+Epoch 451/500 | Train: 0.0145 | Test: 0.3126 | LR: 0.000000 | Time: 4.7s
+Epoch 461/500 | Train: 0.0146 | Test: 0.3125 | LR: 0.000000 | Time: 4.8s
+Epoch 471/500 | Train: 0.0147 | Test: 0.3135 | LR: 0.000000 | Time: 4.8s
+Epoch 481/500 | Train: 0.0146 | Test: 0.3126 | LR: 0.000000 | Time: 4.7s
+Epoch 491/500 | Train: 0.0146 | Test: 0.3124 | LR: 0.000000 | Time: 4.7s
+Training completed in 2362.84 seconds (39.38 minutes)
+Epoch 500/500 | Train: 0.0146 | Test: 0.3122 | LR: 0.000000
+
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/train_on_all_mimic.py", line 105, in <module>
+    main()
+  File "/home/stu7/Eduardo/train_on_all_mimic.py", line 95, in main
+    np.savez(
+  File "/home/stu7/.conda/envs/group7/lib/python3.10/site-packages/numpy/lib/npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "/home/stu7/.conda/envs/group7/lib/python3.10/site-packages/numpy/lib/npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+  File "/home/stu7/.conda/envs/group7/lib/python3.10/site-packages/numpy/lib/npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+  File "/home/stu7/.conda/envs/group7/lib/python3.10/zipfile.py", line 1254, in __init__
+    self.fp = io.open(file, filemode)
+FileNotFoundError: [Errno 2] No such file or directory: 'TrainResults/MIMIC/86643930_0081.npz'

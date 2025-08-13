@@ -1,0 +1,19 @@
+python: can't open file '/home/stu7/Eduardo/mimic_125_nofilter.py.py': [Errno 2] No such file or directory
+python: can't open file '/home/stu7/Eduardo/mimic_125_nofilter.py.py': [Errno 2] No such file or directory
+python: can't open file '/home/stu7/Eduardo/mimic_125_nofilter.py.py': [Errno 2] No such file or directory
+python: can't open file '/home/stu7/Eduardo/mimic_125_nofilter.py.py': [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/bidmc_nofilter.py", line 56, in <module>
+    mf.train_on_all(
+    ~~~~~~~~~~~~~~~^
+        bidmc_records_list,
+        ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **train_params,
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/stu7/Eduardo/lib/model_funcs.py", line 360, in train_on_all
+    elapsed_seconds = int(elapsed_time)
+                          ^^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'elapsed_time' where it is not associated with a value

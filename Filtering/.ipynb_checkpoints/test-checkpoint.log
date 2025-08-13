@@ -1,0 +1,27 @@
+[2025-08-12T14:40:24+0300] [INFO] 
+Processing record: 84209926_0025
+[2025-08-12T14:40:37+0300] [INFO] 11819 out of 12789 PPG are valid
+[2025-08-12T14:40:50+0300] [INFO] 12444 out of 12789 II are valid
+[2025-08-12T14:40:50+0300] [INFO] 11607 out of 12789 total segments are valid.
+[2025-08-12T14:40:50+0300] [INFO] Using device: cuda:0
+[2025-08-12T14:42:38+0300] [INFO] Epoch  1/500 | Train: 0.2607 | Test: 0.2231 | LR: 0.001000 | Time: 106.6s
+[2025-08-12T14:45:10+0300] [INFO] Processing record: 80666640_0038
+[2025-08-12T14:45:20+0300] [INFO] 9033 out of 9398 PPG are valid
+[2025-08-12T14:45:29+0300] [INFO] 7105 out of 9398 II are valid
+[2025-08-12T14:45:29+0300] [INFO] 6850 out of 9398 total segments are valid.
+[2025-08-12T14:45:29+0300] [INFO] Using device: cuda:0
+[2025-08-12T14:45:33+0300] [INFO] Epoch  1/500 | Train: 0.5354 | Test: 0.5350 | LR: 0.001000 | Time: 2.3s
+[2025-08-12T14:45:52+0300] [INFO] Epoch 11/500 | Train: 0.1951 | Test: 0.4729 | LR: 0.001000 | Time: 1.9s
+[2025-08-12T14:46:11+0300] [INFO] Epoch 21/500 | Train: 0.0810 | Test: 0.4742 | LR: 0.001000 | Time: 1.9s
+[2025-08-12T14:46:30+0300] [INFO] Epoch 31/500 | Train: 0.0463 | Test: 0.4953 | LR: 0.001000 | Time: 1.9s
+[2025-08-12T14:46:49+0300] [INFO] Epoch 41/500 | Train: 0.0455 | Test: 0.4919 | LR: 0.001000 | Time: 1.9s
+[2025-08-12T14:47:25+0300] [INFO] Processing record: 84560969_0002
+[2025-08-12T14:47:36+0300] [INFO] 7599 out of 10619 PPG are valid
+[2025-08-12T14:47:46+0300] [INFO] 10577 out of 10619 II are valid
+[2025-08-12T14:47:46+0300] [INFO] 7592 out of 10619 total segments are valid.
+[2025-08-12T14:47:46+0300] [INFO] Using device: cuda:0
+[2025-08-12T14:47:50+0300] [INFO] Epoch  1/500 | Train: 0.4348 | Test: 0.5150 | LR: 0.001000 | Time: 2.5s
+[2025-08-12T14:48:11+0300] [INFO] Epoch 11/500 | Train: 0.2383 | Test: 0.3719 | LR: 0.001000 | Time: 2.1s
+[2025-08-12T14:48:32+0300] [INFO] Epoch 21/500 | Train: 0.1041 | Test: 0.5059 | LR: 0.001000 | Time: 2.1s
+[2025-08-12T14:48:53+0300] [INFO] Epoch 31/500 | Train: 0.0710 | Test: 0.5354 | LR: 0.001000 | Time: 2.1s
+[2025-08-12T14:49:14+0300] [INFO] Epoch 41/500 | Train: 0.0478 | Test: 0.4533 | LR: 0.001000 | Time: 2.1s

@@ -1,0 +1,52 @@
+version = 1
+disable_existing_loggers = false
+
+[formatters.simple]
+format = "[%(levelname)s] %(message)s"
+
+[formatters.detailed]
+format = "[%(asctime)s] [%(levelname)s] %(message)s"
+datefmt = "%Y-%m-%d %H:%M:%S"
+
+[handlers.stdout]
+class = "logging.StreamHandler"
+level = "DEBUG"
+formatter = "simple"
+stream = "ext://sys.stderr"
+
+[handlers.file]
+class = "logging.handlers.RotatingFileHandler"
+level = "DEBUG"
+formatter = "detailed"
+filename = "test.log"
+maxBytes = 10000000
+backupCount = 3
+
+[loggers.file_and_stdout]
+level = "INFO"
+handlers = [
+    "stdout",
+    "file",
+]
+propagate = false
+
+[loggers.file_only]
+level = "INFO"
+handlers = [
+    "file",
+]
+propagate = false
+
+[loggers.stdout_only]
+level = "INFO"
+handlers = [
+    "stdout",
+]
+propagate = false
+
+[loggers.debug]
+level = "DEBUG"
+handlers = [
+    "stdout",
+]
+propagate = false

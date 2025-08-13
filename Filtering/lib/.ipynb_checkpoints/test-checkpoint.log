@@ -1,0 +1,10 @@
+[2025-08-12 11:31:01] [INFO] info message
+[2025-08-12 11:31:01] [WARNING] warning message
+[2025-08-12 11:31:01] [ERROR] error message
+[2025-08-12 11:31:01] [CRITICAL] critical message
+[2025-08-12 11:31:01] [ERROR] exception message
+Traceback (most recent call last):
+  File "/home/stu7/Eduardo/lib/log_config.py", line 90, in <module>
+    1 / 0
+    ~~^~~
+ZeroDivisionError: division by zero
